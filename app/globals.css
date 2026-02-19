@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sky-soft: #DBEAFE;
+  --coral: #F97316;
+  --coral-dark: #EA6B00;
+  --navy: #1E3A5F;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FFFFFF;
+  color: #1E3A5F;
+  font-family: 'Nunito', sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #DBEAFE;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #F97316;
+  border-radius: 10px;
+}
+
+@layer utilities {
+  .section-padding {
+    padding: 6rem 1.5rem;
+  }
+  .coral-gradient {
+    background: linear-gradient(135deg, #F97316 0%, #FB923C 100%);
+  }
+  .sky-gradient {
+    background: linear-gradient(135deg, #DBEAFE 0%, #BFDBFE 100%);
+  }
+}
